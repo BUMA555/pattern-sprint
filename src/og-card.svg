@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4f7f2"/>
+  <rect x="42" y="42" width="1116" height="546" rx="8" fill="#172b29"/>
+  <g transform="translate(92 96)">
+    <rect width="24" height="24" rx="5" fill="#e85d48"/>
+    <rect x="31" width="24" height="24" rx="5" fill="#178e82"/>
+    <rect y="31" width="24" height="24" rx="5" fill="#f0bb3d"/>
+    <rect x="31" y="31" width="24" height="24" rx="5" fill="#3d6fc8"/>
+  </g>
+  <text x="174" y="137" fill="#ffffff" font-family="Arial, sans-serif" font-size="34" font-weight="700">PATTERN SPRINT</text>
+  <text x="94" y="269" fill="#ffffff" font-family="Arial, sans-serif" font-size="70" font-weight="700">Spot the rule.</text>
+  <text x="96" y="324" fill="#dcefe5" font-family="Arial, sans-serif" font-size="27">Three quick visual puzzles. A fresh challenge every day.</text>
+  <g transform="translate(96 382)">
+    <rect width="176" height="132" rx="8" fill="#ffe8e1"/>
+    <circle cx="88" cy="66" r="30" fill="#e85d48"/>
+    <rect x="194" width="176" height="132" rx="8" fill="#dcefe5"/>
+    <path d="M282 34 312 91h-60z" fill="#178e82"/>
+    <rect x="388" width="176" height="132" rx="8" fill="#e4edff"/>
+    <rect x="450" y="38" width="52" height="52" rx="4" fill="#3d6fc8" transform="rotate(45 476 64)"/>
+    <rect x="582" width="176" height="132" rx="8" fill="#ffffff"/>
+    <circle cx="670" cy="66" r="31" fill="none" stroke="#3d6fc8" stroke-width="12"/>
+    <rect x="776" width="176" height="132" rx="8" fill="#172b29" stroke="#dcefe5" stroke-width="2" stroke-dasharray="8 8"/>
+    <text x="864" y="88" fill="#dcefe5" font-family="Arial, sans-serif" font-size="68" font-weight="700" text-anchor="middle">?</text>
+  </g>
+</svg>
